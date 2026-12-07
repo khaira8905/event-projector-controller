@@ -480,3 +480,7 @@ All routes except sign-in, health and media file downloads require the operator 
 | Video plays muted on the display | Click the display window once (browser autoplay policy). |
 | "The display blocked fullscreen" | Click the display window once, or press `F` there. |
 | The projector PC can't connect | Allow ports 5173/4000 in the firewall and use the LAN address printed by the server. |
+
+## Licence
+
+© 2026 Gurjashan Singh Khaira. All rights reserved. The code is published for viewing; please ask before reusing it.
